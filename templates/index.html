@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Student Performance Dashboard</h1>
+        <p>Monitor academic progress and student success</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p>120</p>
+            </div>
+
+            <div class="card">
+                <h3>Average GPA</h3>
+                <p>3.42</p>
+            </div>
+
+            <div class="card">
+                <h3>Completion Rate</h3>
+                <p>87%</p>
+            </div>
+        </section>
+
+        <section class="students">
+            <h2>Student Performance</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Course</th>
+                        <th>Grade</th>
+                        <th>GPA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Alex Johnson</td>
+                        <td>Data Science</td>
+                        <td>A</td>
+                        <td>3.9</td>
+                    </tr>
+                    <tr>
+                        <td>Sarah Williams</td>
+                        <td>Statistics</td>
+                        <td>B</td>
+                        <td>3.4</td>
+                    </tr>
+                    <tr>
+                        <td>Michael Brown</td>
+                        <td>Computer Science</td>
+                        <td>A</td>
+                        <td>3.8</td>
+                    </tr>
+                    <tr>
+                        <td>Emily Davis</td>
+                        <td>Mathematics</td>
+                        <td>B</td>
+                        <td>3.2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="charts">
+            <div class="chart-card">
+                <h2>Grade Distribution</h2>
+                <canvas id="gradeChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h2>Course Performance</h2>
+                <canvas id="courseChart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="{{ url_for('static', filename='charts.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #263247;
+}
+
+header {
+    background-color: #243b64;
+    color: white;
+    padding: 30px 40px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #d6deeb;
+    font-size: 14px;
+}
+
+main {
+    padding: 35px 40px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #243b64;
+}
+
+.students {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.students h2 {
+    margin-bottom: 22px;
+    color: #243b64;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 16px;
+    border-bottom: 1px solid #e8edf3;
+}
+
+th {
+    background-color: #f4f6fa;
+    color: #52627a;
+    font-size: 13px;
+}
+
+td {
+    font-size: 14px;
+}
+
+tr:hover {
+    background-color: #f8faff;
+}
+
+@media (max-width: 700px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+/* Dashboard Charts */
+
+.charts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.chart-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    min-width: 0;
+}
+
+.chart-card h2 {
+    color: #243b64;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.chart-card canvas {
+    max-height: 300px;
+}
+
+@media (max-width: 700px) {
+    .charts {
+        grid-template-columns: 1fr;
+    }
+}
+.chart-card canvas {
+    width: 100% !important;
+    height: 280px !important;
+}
