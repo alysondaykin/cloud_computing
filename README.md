@@ -1,6 +1,11 @@
 # Student Performance Dashboard
 ## Cloud Application and Multi-Cloud Final Project
 
+Project Members:
+- Kennedy Nguyen
+- Alyson Daykin
+
+
 ### 1. Project Overview
 
 The Student Performance Dashboard is a web application developed using Python, Flask, HTML, CSS, and JavaScript. The application provides a visual overview of student academic performance through summary statistics, a student performance table, and interactive charts.
@@ -103,11 +108,9 @@ All three Terraform configurations were formatted, initialized, and successfully
 
 ### 7. Azure Deployment Note
 
-The Azure Terraform configuration was created as part of this project to demonstrate how the Student Performance Dashboard could be deployed using Microsoft Azure.
+The Azure Terraform configuration was created, initialized, and successfully validated. An Azure deployment was attempted using the Azure for Students subscription. However, deployment was blocked because the subscription had an F1 App Service quota limit of 0 in the selected region.
 
-However, deployment could not be completed because the Azure for Students subscription could not be activated through the University of Arkansas account. The only available subscription was UITS-VDI.
-
-The Azure configuration is included to demonstrate the intended infrastructure and deployment process.
+The application was not successfully deployed to Azure. The Terraform configuration remains included in this project to demonstrate the Azure infrastructure setup.
 
 ### 8. Conclusion
 
