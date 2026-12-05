@@ -1,10 +1,9 @@
 # Student Performance Dashboard
 ## Cloud Application and Multi-Cloud Final Project
 
-Project Members:
+**Group Members:**
 - Kennedy Nguyen
 - Alyson Daykin
-
 
 ### 1. Project Overview
 
